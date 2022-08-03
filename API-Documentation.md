@@ -52,7 +52,7 @@ Returns the information about the current user that is logged in.
 * Require Authentication: true
 * Request
   * Method: GET
-  * URL: /users/profile
+  * URL: /users/current/profile
   * Body: none
 
 * Successful Response
@@ -78,7 +78,7 @@ information.
 * Require Authentication: false
 * Request
   * Method: POST
-  * URL: /login
+  * URL: /users/login
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -254,7 +254,7 @@ Returns all the groups.
 * Require Authentication: true
 * Request
   * Method: GET
-  * URL: /users/profile/groups
+  * URL: /users/current/groups
   * Body: none
 
 * Successful Response
