@@ -52,7 +52,7 @@ Returns the information about the current user that is logged in.
 * Require Authentication: true
 * Request
   * Method: GET
-  * URL: /users/me
+  * URL: /users/current
   * Body: none
 
 * Successful Response
@@ -144,7 +144,7 @@ user's information.
 * Require Authentication: false
 * Request
   * Method: POST
-  * URL: /signup
+  * URL: /users
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -254,7 +254,7 @@ Returns all the groups.
 * Require Authentication: true
 * Request
   * Method: GET
-  * URL: /users/me/groups
+  * URL: /groups/users/current
   * Body: none
 
 * Successful Response
@@ -590,7 +590,7 @@ Returns all venues for a group specified by its id
   the group with a status of "co-host"
 * Request
   * Method: GET
-  * URL:/venues/:groupId
+  * URL:/venues/groups/:groupId
   * Headers:
     * Content-Type: application/json
   * Body: none
@@ -640,7 +640,7 @@ Creates and returns a new venue for a group specified by its id
   the group with a status of "co-host"
 * Request
   * Method: POST
-  * URL: /venues/:groupId
+  * URL: /venues/groups/:groupId
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -853,7 +853,7 @@ Returns all the events of a group specified by its id
 * Require Authentication: false
 * Request
   * Method: GET
-  * URL: /events/:groupId
+  * URL: /events/groups/:groupId
   * Body: none
 
 * Successful Response
@@ -998,7 +998,7 @@ Creates and returns a new event for a group specified by its id
   the group with a status of "co-host"
 * Request
   * Method: POST
-  * URL: /events/:groupId
+  * URL: /events/groups/:groupId
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -1262,7 +1262,7 @@ Returns the members of a group specified by its id.
 * Require Authentication: false
 * Request
   * Method: GET
-  * URL: /members/:groupId
+  * URL: /members/groups/:groupId
   * Body: none
 
 * Successful Response: If you ARE the organizer or a co-host of the group. Shows
@@ -1353,7 +1353,7 @@ Request a new membership for a group specified by id.
 * Require Authentication: true
 * Request
   * Method: POST
-  * URL: /members/:groupId
+  * URL: /members/groups/:groupId
   * Headers:
     * Content-Type: application/json
   * Body: none
@@ -1425,7 +1425,7 @@ Change the status of a membership for a group specified by id.
     * Current User must already be the organizer
 * Request
   * Method: PATCH
-  * URL: /members/:groupId/:memberId
+  * URL: /members/:memberId/groups/:groupId
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -1519,7 +1519,7 @@ Delete a membership to a group specified by id.
   the user whose membership is being deleted
 * Request
   * Method: DELETE
-  * URL: /members/:groupId/:memberId
+  * URL: /members/:memberId/groups/:groupId
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -1593,7 +1593,7 @@ Returns the attendees of an event specified by its id.
 * Require Authentication: false
 * Request
   * Method: GET
-  * URL: /attendees/:eventId
+  * URL: /attendees/events/:eventId
   * Body: none
 
 * Successful Response: If you ARE the organizer of the group or a member of the
@@ -1687,7 +1687,7 @@ Request attendance for an event specified by id.
 * Require Authorization: Current User must be a member of the group
 * Request
   * Method: POST
-  * URL: /attendees/:eventId
+  * URL: /attendees/events/:eventId
   * Headers:
     * Content-Type: application/json
   * Body: none
@@ -1755,7 +1755,7 @@ Change the status of an attendance for an event specified by id.
   have a membership to the group with the status of "co-host"
 * Request
   * Method: PATCH
-  * URL: /attendees/:eventId/:attendeeId
+  * URL: /attendees/:attendeeId/events/:eventId
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -1830,7 +1830,7 @@ Delete an attendance to an event specified by id.
   the user whose attendance is being deleted
 * Request
   * Method: DELETE
-  * URL: /attendees/:eventId/:attendeeId
+  * URL: /attendees/:attendeeId/events/:eventId
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -1902,7 +1902,7 @@ Delete an existing image.
 * Require proper authorization: Image must belong to the current user
 * Request
   * Method: DELETE
-  * URL: /images/:userId
+  * URL: /images/:imageId/users/current
   * Body: none
 
 * Successful Response
