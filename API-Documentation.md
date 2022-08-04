@@ -254,7 +254,7 @@ Returns all the groups.
 * Require Authentication: true
 * Request
   * Method: GET
-  * URL: /users/current/groups
+  * URL: /users/:userId/groups
   * Body: none
 
 * Successful Response
