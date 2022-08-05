@@ -1,4 +1,4 @@
-# `meetup_Project(name pending)`
+# `Meet Up Project`
 
 ## Database Schema Design
 
