@@ -2,7 +2,8 @@
 
 ## Database Schema Design
 
-`<insert database schema design here>`
+![DB Schema](https://user-images.githubusercontent.com/90014250/182977736-a96032d4-9eaf-40a0-88d4-512a84f90f14.png)
+
 
 ## API Documentation
 
