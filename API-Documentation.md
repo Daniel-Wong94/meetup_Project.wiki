@@ -1520,7 +1520,7 @@ Delete a membership to a group specified by id.
   the user whose membership is being deleted
 * Request
   * Method: DELETE
-  * URL: /members/:memberId
+  * URL: /groups/:groupId/members/:memberId
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -1831,7 +1831,7 @@ Delete an attendance to an event specified by id.
   the user whose attendance is being deleted
 * Request
   * Method: DELETE
-  * URL: /attendees/:attendeeId
+  * URL: /events/:eventId/attendees/:attendeeId
   * Headers:
     * Content-Type: application/json
   * Body:
