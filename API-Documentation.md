@@ -2078,13 +2078,11 @@ Changes current user's email or password.
       "newPassword" : "newPass"
     }
 
-    ```json
     {
       "currentPassword": "currentPass",
       "newEmail" : "newEmail"
     }
 
-    ```json
     {
       "currentPassword": "currentPass",
       "newPassword" : "newPass",
