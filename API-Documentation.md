@@ -137,6 +137,30 @@ information.
     }
     ```
 
+### Log Out a User
+
+Logs out a current user and returns successful message.
+
+* Require Authentication: false
+* Request
+  * Method: DELETE
+  * URL: /api/users/logout
+  * Headers:
+    * Content-Type: application/json
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body
+
+  ```json
+  {
+    "message" : "Successfully logged out"
+  }
+  ```
+
 ### Sign Up a User
 
 Creates a new user, logs them in as the current user, and returns the current
