@@ -143,7 +143,7 @@ Logs out a current user and returns successful message.
 
 * Require Authentication: false
 * Request
-  * Method: DELETE
+  * Method: POST
   * URL: /api/users/logout
   * Headers:
     * Content-Type: application/json
