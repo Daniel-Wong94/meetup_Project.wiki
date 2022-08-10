@@ -155,11 +155,26 @@ Logs out a current user and returns successful message.
     * Content-Type: application/json
   * Body
 
+
   ```json
   {
     "message" : "Successfully logged out"
   }
   ```
+
+* Error Response
+  * No current user logged in
+  * Status Code: 403
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "No user currently logged in"
+    }
+    ```
+
 
 ### Sign Up a User
 
