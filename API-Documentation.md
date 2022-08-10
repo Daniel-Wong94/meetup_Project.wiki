@@ -2058,3 +2058,60 @@ Logs out a current user and returns successful message.
       "message": "No user currently logged in"
     }
     ```
+
+### Change User Email or Password
+
+Changes current user's email or password.
+
+* Require Authentication: true
+* Request
+  * Method: PATCH
+  * URL: /api/users/profile
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+    newEmail and/or newPassword
+
+    ```json
+    {
+      "currentPassword": "currentPass",
+      "newPassword" : "newPass"
+    }
+
+    ```json
+    {
+      "currentPassword": "currentPass",
+      "newEmail" : "newEmail"
+    }
+
+    ```json
+    {
+      "currentPassword": "currentPass",
+      "newPassword" : "newPass",
+      "newEmail" : "newEmail"
+    }
+
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body
+
+    ```json
+    {
+      "message": "Successfully updated credentials"
+    }
+
+* Error Response: Invalid credentials
+  * Status Code: 401
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Invalid credentials",
+      "statusCode": 401
+    }
+    ```
