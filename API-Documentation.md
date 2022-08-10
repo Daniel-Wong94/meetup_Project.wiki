@@ -137,43 +137,6 @@ information.
     }
     ```
 
-### Log Out a User
-
-Logs out a current user and returns successful message.
-
-* Require Authentication: false
-* Request
-  * Method: POST
-  * URL: /api/users/logout
-  * Headers:
-    * Content-Type: application/json
-  * Body: none
-
-* Successful Response
-  * Status Code: 200
-  * Headers:
-    * Content-Type: application/json
-  * Body
-
-    ```json
-    {
-      "message": "Successfully logged out"
-    }
-
-* Error Response
-  * No current user logged in
-  * Status Code: 403
-  * Headers:
-    * Content-Type: application/json
-  * Body:
-
-    ```json
-    {
-      "message": "No user currently logged in"
-    }
-    ```
-
-
 ### Sign Up a User
 
 Creates a new user, logs them in as the current user, and returns the current
@@ -2055,5 +2018,43 @@ Return events filtered by query parameters.
         "type": "Type must be 'Online' or 'In Person'",
         "startDate": "Start date must be a valid datetime",
       }
+    }
+    ```
+
+## ADDED FEATURES:
+
+### Log Out a User
+
+Logs out a current user and returns successful message.
+
+* Require Authentication: true
+* Request
+  * Method: POST
+  * URL: /api/users/logout
+  * Headers:
+    * Content-Type: application/json
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body
+
+    ```json
+    {
+      "message": "Successfully logged out"
+    }
+
+* Error Response
+  * No current user logged in
+  * Status Code: 403
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "No user currently logged in"
     }
     ```
