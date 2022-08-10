@@ -155,12 +155,10 @@ Logs out a current user and returns successful message.
     * Content-Type: application/json
   * Body
 
-
-  ```json
-  {
-    "message" : "Successfully logged out"
-  }
-  ```
+    ```json
+    {
+      "message": "Successfully logged out"
+    }
 
 * Error Response
   * No current user logged in
