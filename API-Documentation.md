@@ -2141,3 +2141,16 @@ Deletes current user's account.
     {
       "message": "Successfully deleted user"
     }
+
+* Error Response: Invalid credentials
+  * Status Code: 401
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Invalid credentials",
+      "statusCode": 401
+    }
+    ```
