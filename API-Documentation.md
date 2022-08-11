@@ -255,7 +255,7 @@ Returns all the groups.
 * Require Authentication: true
 * Request
   * Method: GET
-  * URL: /api/users/:userId/groups
+  * URL: /api/users/profile/groups
   * Body: none
 
 * Successful Response
