@@ -2113,3 +2113,31 @@ Changes current user's email or password.
       "statusCode": 401
     }
     ```
+
+### Delete Current User
+
+Deletes current user's account.
+
+* Require Authentication: true
+* Request
+  * Method: DELETE
+  * URL: /api/users/profile
+  * Headers:
+    * Content-Type: application/json
+  * Body: 
+
+    ```json
+    {
+      "password": "secret password"
+    }
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body
+
+    ```json
+    {
+      "message": "Successfully deleted user"
+    }
