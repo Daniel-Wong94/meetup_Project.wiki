@@ -1597,9 +1597,7 @@ Returns the attendees of an event specified by its id.
   * URL: /api/events/:eventId/attendees
   * Body: none
 
-* Successful Response: If you ARE the organizer of the group or a member of the
-  group with a status of "co-host". Shows only
-  attendees without a status of "pending".
+* Successful Response: If you ARE the organizer of the group or a member of the group with a status of "co-host". Shows all attendees.
   * Status Code: 200
   * Headers:
     * Content-Type: application/json
